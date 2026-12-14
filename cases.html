@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Retest cases</title><meta name="sample-version" content="2"></head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Retest cases</title><meta name="sample-version" content="3"></head>
 <body><main>
 <h1>Retest cases</h1>
 <section id="s1"><h2>Unchanged image</h2>
@@ -10,6 +10,7 @@
 </section>
 <section id="s3"><h2>Unchanged field</h2>
 <input type="text" name="keep">
+<img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='60'><rect width='120' height='60' fill='%23205080'/></svg>" width="120" height="60" id="mover">
 </section>
 <section id="s4"><h2>Fixed image</h2>
 <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='60'><rect width='120' height='60' fill='%23205080'/></svg>" width="120" height="60" alt="Blue rectangle">
@@ -37,13 +38,14 @@
 </section>
 <section id="s11"><h2>Moved with id, end</h2>
 <p>End box.</p>
-<img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='60'><rect width='120' height='60' fill='%23205080'/></svg>" width="120" height="60" id="mover">
+
 </section>
 <section id="s12"><h2>Wrapper added</h2>
-<div class="wrap"><img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='60'><rect width='120' height='60' fill='%23205080'/></svg>" width="120" height="60"></div>
+<div class="wrap"><div class="inner"><img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='60'><rect width='120' height='60' fill='%23205080'/></svg>" width="120" height="60"></div></div>
 </section>
 <section id="s13"><h2>Sibling inserted before</h2>
 <p>A good new paragraph.</p>
+<p>A second good paragraph.</p>
 <p style="color:#b5b5b5;background:#ffffff">Grey sentence that gets pushed down.</p>
 </section>
 <section id="s14"><h2>First of two removed</h2>
